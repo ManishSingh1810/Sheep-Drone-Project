@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Outputs / generated artifacts (do not push)
+output/
+*.mp4
+*.avi
+
+# Raw inputs / large data (keep out of git; store externally)
+videos/
+data/frames_raw/
+data/frames_labeled/
+dataset/
+
+# Model weights (large binaries)
+models/*.pt
+
+# SAM3 repo assets can be huge (keep code, ignore assets)
+sam3_repo/assets/
+

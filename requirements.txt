@@ -1,0 +1,17 @@
+# Core dependencies for Roboflow inference and video processing
+inference-sdk
+opencv-python
+numpy
+
+# Additional dependencies (optional, for other features)
+ultralytics>=8.3.0
+torch>=2.0.0
+tqdm>=4.65.0
+roboflow>=0.1.0
+
+
+
+
+
+
+
